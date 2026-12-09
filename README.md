@@ -39,6 +39,6 @@ LA APLICACIÓN PERMITE:
 
 # DEMO PÚBLICA
 STREAMLIT CLOUD
-
+https://bank-review-sentiment-analysis-vrnwmitsguyreyvyr743qg.streamlit.app/
 MODELO EN HUGGING FACE
 https://huggingface.co/mariangulo98/bank-sentimentt
